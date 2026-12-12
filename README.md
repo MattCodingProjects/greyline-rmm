@@ -1,4 +1,4 @@
-# Greyline Monitor
+# Greyline RMM
 
 Remote monitoring and management (RMM) platform built for Greyline Group's managed IT service. A Python agent on each endpoint streams telemetry to a Node.js server over Socket.IO, operators act on devices from a React dashboard, and every remote action passes through validation, rate limits, a kill switch, signature checks and a hash-chained audit log.
 
