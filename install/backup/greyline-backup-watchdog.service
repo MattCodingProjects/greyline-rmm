@@ -1,0 +1,7 @@
+[Unit]
+Description=Greyline backup heartbeat watchdog
+
+[Service]
+Type=oneshot
+EnvironmentFile=/etc/greyline/backup.env
+ExecStart=/opt/greyline/greyline-monitor/install/backup/greyline-backup-watchdog.sh

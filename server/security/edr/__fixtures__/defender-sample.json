@@ -1,0 +1,55 @@
+{
+  "provider": "defender",
+  "alerts": [
+    {
+      "id": "da-0001",
+      "title": "Ransomware behavior detected: files encrypted by unknown process",
+      "category": "ransomware",
+      "severity": "medium",
+      "status": "new",
+      "createdDateTime": "2026-07-20T06:12:00Z",
+      "evidence": [
+        { "@odata.type": "#microsoft.graph.security.deviceEvidence", "deviceDnsName": "WS-RECEPTION.demo.local", "ipInterfaces": ["10.0.0.21"] },
+        { "@odata.type": "#microsoft.graph.security.userEvidence", "userAccount": { "userPrincipalName": "Thandi@democlient.example" } }
+      ]
+    },
+    {
+      "id": "da-0002",
+      "title": "Suspicious LSASS memory access",
+      "category": "credentialAccess",
+      "severity": "medium",
+      "status": "inProgress",
+      "createdDateTime": "2026-07-20T07:30:00Z",
+      "evidence": [
+        { "@odata.type": "#microsoft.graph.security.deviceEvidence", "deviceDnsName": "WS-ACCOUNTS.demo.local", "ipInterfaces": ["10.0.0.34"] }
+      ]
+    },
+    {
+      "id": "da-0003",
+      "title": "Windows Defender definition update completed",
+      "category": "informational",
+      "severity": "informational",
+      "status": "new",
+      "createdDateTime": "2026-07-20T08:00:00Z",
+      "evidence": []
+    },
+    {
+      "id": "da-0004",
+      "title": "Malware quarantined: Trojan:Win32/Emotet",
+      "category": "malware",
+      "severity": "high",
+      "status": "resolved",
+      "createdDateTime": "2026-07-19T15:45:00Z",
+      "evidence": [
+        { "@odata.type": "#microsoft.graph.security.deviceEvidence", "deviceDnsName": "WS-SALES.demo.local", "ipInterfaces": ["10.0.0.40"] }
+      ]
+    },
+    {
+      "id": "da-0005",
+      "title": "Anomalous sign-in pattern",
+      "severity": "futureSeverityValue",
+      "status": "somethingNew",
+      "createdDateTime": "not-a-date"
+    }
+  ]
+}

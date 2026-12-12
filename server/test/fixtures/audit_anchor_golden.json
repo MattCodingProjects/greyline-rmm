@@ -1,0 +1,19 @@
+{
+  "privSeedB64": "AQIDBAUGBwgJCgsMDQ4PEBESExQVFhcYGRobHB0eHyA=",
+  "keyId": "golden-1",
+  "pubB64url": "ebVWLo_mVPlAeLES6KmLp5AfhTrmlb7X4OORC60ElmQ",
+  "head": {
+    "seq": 42,
+    "headHash": "abababababababababababababababababababababababababababababababab",
+    "ts": "2026-07-02T00:00:00.000Z",
+    "canonical": "{\"headHash\":\"abababababababababababababababababababababababababababababababab\",\"seq\":42,\"ts\":\"2026-07-02T00:00:00.000Z\"}",
+    "psrSig": "gPtep4cjYfXg9yx4eKfdCCw+lDwevo4jn9TIg+tTT2GASaZyRzRXYSai20liRFs4eAfeyr7Vu5HAU9JOUhONCg=="
+  },
+  "checkpoint": {
+    "droppedThrough": 21,
+    "droppedHash": "cdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcd",
+    "ts": "2026-07-02T00:00:01.000Z",
+    "canonical": "{\"droppedHash\":\"cdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcd\",\"droppedThrough\":21,\"kind\":\"checkpoint\",\"ts\":\"2026-07-02T00:00:01.000Z\"}",
+    "psrSig": "WNqocGvepkPWv4XDucl3KrYIBV9brWs6GOVr5DIDyLvlvw2R7fIceYtol1V8KKBIiAGvx/s87ZIWNLWbfeD7Dw=="
+  }
+}

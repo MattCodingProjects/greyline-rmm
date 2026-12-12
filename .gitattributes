@@ -1,0 +1,16 @@
+# Enforce LF for source/text files so a Windows editor can't churn line endings
+# into the repo. The server, agents, and VPS all run on LF; a CRLF commit shows
+# up as a whole-file diff that buries real changes (see the index.js churn caught
+# in the 2026-07-22/23 hardening review).
+*.js    text eol=lf
+*.mjs   text eol=lf
+*.cjs   text eol=lf
+*.ts    text eol=lf
+*.tsx   text eol=lf
+*.jsx   text eol=lf
+*.py    text eol=lf
+*.json  text eol=lf
+*.md    text eol=lf
+*.sh    text eol=lf
+*.yml   text eol=lf
+*.yaml  text eol=lf

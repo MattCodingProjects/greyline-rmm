@@ -1,0 +1,10 @@
+[Unit]
+Description=Greyline monitor DB off-site backup (restic → R2)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+EnvironmentFile=/etc/greyline/backup.env
+ExecStart=/opt/greyline/greyline-monitor/install/backup/greyline-backup.sh
+Nice=10

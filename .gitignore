@@ -1,0 +1,65 @@
+# Dependencies
+node_modules/
+dashboard/node_modules/
+server/node_modules/
+
+# Database / persistence
+server/greyline.json
+server/greyline.json.tmp
+server/greyline.json.bak
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+client-agent/__pycache__/
+client-agent/.agent_id
+
+# PyInstaller build output
+client-agent/build/
+client-agent/dist/
+
+# Environment / secrets
+.env
+client-agent/.env
+client-agent/build_config.py
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Vite build output
+dashboard/dist/
+dashboard/tsconfig.tsbuildinfo
+.superpowers/
+
+# Playwright MCP scratch outputs
+.playwright-mcp/
+
+# Backup env secrets (the .example is intentionally kept tracked)
+install/backup/*.env
+/etc/greyline/backup.env
+
+# Per-client backup credential secrets (restic password + append-only R2 keys)
+# Never committed — operators populate this on the server only.
+*backup-secrets*.json
+server/*backup-secrets*.json
+
+# Per-client DELETE-capable R2 credentials for the server-side prune job.
+# Kept strictly separate from the agent's append-only creds (see backupPruneSecrets.js).
+*backup-prune-secrets*.json
+server/*backup-prune-secrets*.json
+
+# Claude Code local state (settings, agent worktrees)
+.claude/
+client-agent/.venv/
+client-agent/.venv-test/
+
+# Agent runtime state written on the local machine (BSOD shutdown watermark, etc.)
+# — never a repo artifact; on a frozen prod agent it lives under ProgramData.
+client-agent/.shutdown_state.json
+# Agent runtime state: last successful backup (F7 cadence across restarts).
+client-agent/.backup_last_success.json

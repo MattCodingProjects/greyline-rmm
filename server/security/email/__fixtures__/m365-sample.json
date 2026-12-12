@@ -1,0 +1,41 @@
+{
+  "provider": "m365",
+  "events": [
+    {
+      "NetworkMessageId": "a1b2c3d4-0001",
+      "ThreatTypes": "Malware",
+      "DeliveryAction": "blocked",
+      "SenderFromAddress": "attacker@malicious.com",
+      "RecipientEmailAddress": "user@contoso.com",
+      "Subject": "Your Package Delivery",
+      "Timestamp": "2026-07-20T10:30:00Z"
+    },
+    {
+      "NetworkMessageId": "a1b2c3d4-0002",
+      "ThreatTypes": "Malware",
+      "DeliveryAction": "quarantined",
+      "SenderFromAddress": "spear@phishing.net",
+      "RecipientEmailAddress": "admin@contoso.com",
+      "Subject": "Urgent: Account Verification",
+      "Timestamp": "2026-07-20T11:15:00Z"
+    },
+    {
+      "NetworkMessageId": "a1b2c3d4-0003",
+      "ThreatTypes": "Phish",
+      "DeliveryAction": "delivered",
+      "SenderFromAddress": "noreply@banks-secure.fake",
+      "RecipientEmailAddress": "victim@contoso.com",
+      "Subject": "Confirm Your Banking Details",
+      "Timestamp": "2026-07-20T12:00:00Z"
+    },
+    {
+      "NetworkMessageId": "a1b2c3d4-0004",
+      "ThreatTypes": "Spam",
+      "DeliveryAction": "junked",
+      "SenderFromAddress": "promo@bulk-sender.com",
+      "RecipientEmailAddress": "user@contoso.com",
+      "Subject": "Buy Now! 50% Off Everything!",
+      "Timestamp": "2026-07-20T13:45:00Z"
+    }
+  ]
+}
